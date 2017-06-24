@@ -7,4 +7,6 @@
 
 In order to reduce the graph, and so make it more amenable to visual analysis, we:
 
-1. "Stacked" edges on top of each other. This means imposing that there is at most *one* `P1 => P2` edge. If `P1`and `P2` co-participated in `n` projects, we attribute value `n` to the `projectsTogether` property.
+1. "Stacked" edges on top of each other. This means imposing that there is at most *one* `P1 => P2` edge. If `P1`and `P2` co-participated in `n` projects, we attribute value `n` to the `projectsTogether` property. This yields a graph with the same 16,592 nodes and 493,014 edges.
+1. Filtered the edges of the stacked graph that encode exactly one project (`projectsTogether = 1`) to obtain a *stable partnership graph*. Nodes that have no edges in the resulting graph (that is, that have no stable partnership), are next dropped. The resulting graph represents partnerships that have been considered satisfactory enough to be carried through from one project to another. This graph has 3,414 nodes, and 46,632 edges.
+1. Further reduced the stable partnership graph to its largest component. This is a network representation of the Horizon 2020 "scene". This graph has 3,138 nodes and 45,698 edges.
