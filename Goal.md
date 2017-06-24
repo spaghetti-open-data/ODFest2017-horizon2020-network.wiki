@@ -1,0 +1,4 @@
+We are looking for clues of power structures in Horizon 2020. We would like to know whether the network contains a way to disprove the following:
+`The success of a research funding application under Horizon 2020 depends only on the merit of the application itself. There are no positional rents to be exploited.`
+
+With the data at hand we could not disprove the hypothesis directly. We settled for an exploratory analysis, looking for anomalies in the patterns of connectivity that are compatible with the exercise of power, though aware    that the data are insufficient to settle the question either way.
