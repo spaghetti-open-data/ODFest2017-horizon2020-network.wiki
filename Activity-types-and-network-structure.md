@@ -24,3 +24,5 @@ Private companies build fewer partnerships than other types of organisations in 
 |REC | 113.0 | 18.3 | 10.6 | 4.9
 |PUB | 64.2 | 13.8 | 5.5 | 1.6
 |OTH | 55.5 | 9.18 | 4.5 | 1.4 
+
+The averages hide that private companies are disproportionately more likely to have only one or two stable partners. 424 out of 1,375 (almost one in three) have only one; but only 87 out of the 631 universities (less than one in seven) are in the same position. 
