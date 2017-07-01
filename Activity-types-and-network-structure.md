@@ -1,4 +1,9 @@
-A variable called `activity type` assigns each organisation to one of five classes: private companies (PRC), higher education establishments (HES), research organisations (REC), public sector (PUB) and other (OTH). 
+A variable called `activity type` assigns each organisation to one of five classes: 
+* private companies (PRC)
+* higher education establishments (HES)
+* research organisations (REC)
+* public sector (PUB)
+* other (OTH). 
 
 These classes have very different network behaviour. Private companies make up the majority of Horizon 2020 participants, but they are underrepresented in the stable partnership network and its giant component. 
 
@@ -15,7 +20,7 @@ Private companies build fewer partnerships than other types of organisations in 
 | Activity type | partners | stable partners | projects | EC contribution |
 | --- | ---: | ---: | ---: | ---: |
 |PRC | 51.6 | 6.1 | 4.3 | 1.6 |
-|HES | 187.9 | 25.9 | 22.3 | 11.2 !
-|REC | 1,931 (11%) | 758 (22%) | 739 (23%) |
-|PUB | 1,328 (8%) | 362 (10%) | 315 (10%) |
-|OTH | 1,931 (11%) | 288 (8%) | 235 (7%) |
+|HES | 187.9 | 25.9 | 22.3 | 11.2 
+|REC | 113.0 | 18.3 | 10.6 | 4.9
+|PUB | 64.2 | 13.8 | 5.5 | 1.6
+|OTH | 55.5 | 9.18 | 4.5 | 1.4 
