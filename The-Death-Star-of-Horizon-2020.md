@@ -3,7 +3,7 @@ We decomposed the giant component of the stable partnership graph into [k-cores]
 The "innermost" (maximal `k`) k-core is composed of 22 highly central organisations. We call it the Death Star. They are mostly high-profile universities and public research centres. No private company or public sector organisation is a part of it. Fraunhofer is the highest-connected organisation of all: it has 704 stable partners. The Centre National de la Rechèrche Scientifique attracts the most resources, ove 350 million Euro, and participates in the most projects, 496. 
 
 Name | Type | Country | projects | stable partners | EC contributions (MEuro)
----|---|---|---|---|---|---:
+---|---|---|---|---|---:
 CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE| REC | FR | 496 | 573 | 355 
 FRAUNHOFER GESELLSCHAFT ZUR FOERDERUNG DER ANGEWANDTEN FORSCHUNG | REC | DE | 403 |704 | 222
 UNIVERSITY OF CAMBRIDGE | HES | UK | 263 | 190 | 175
